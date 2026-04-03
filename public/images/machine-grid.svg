@@ -1,0 +1,27 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#10253f"/>
+  <g stroke="#385b80" stroke-width="2" opacity="0.5">
+    <path d="M0 80h1200"/>
+    <path d="M0 160h1200"/>
+    <path d="M0 240h1200"/>
+    <path d="M0 320h1200"/>
+    <path d="M0 400h1200"/>
+    <path d="M0 480h1200"/>
+    <path d="M0 560h1200"/>
+    <path d="M0 640h1200"/>
+    <path d="M0 720h1200"/>
+    <path d="M120 0v800"/>
+    <path d="M240 0v800"/>
+    <path d="M360 0v800"/>
+    <path d="M480 0v800"/>
+    <path d="M600 0v800"/>
+    <path d="M720 0v800"/>
+    <path d="M840 0v800"/>
+    <path d="M960 0v800"/>
+    <path d="M1080 0v800"/>
+  </g>
+  <rect x="180" y="220" width="840" height="360" rx="20" fill="#153556"/>
+  <rect x="260" y="300" width="300" height="200" rx="12" fill="#f97316"/>
+  <rect x="610" y="300" width="320" height="80" rx="12" fill="#1f3e63"/>
+  <rect x="610" y="410" width="320" height="90" rx="12" fill="#1f3e63"/>
+</svg>
