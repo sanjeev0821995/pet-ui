@@ -29,7 +29,9 @@ export function TestimonialSlider({
           exit={{ opacity: 0, y: -10 }}
           transition={{ duration: 0.35 }}
         >
-          <p className="text-lg font-medium leading-relaxed text-foreground">"{items[index].quote}"</p>
+          <p className="text-lg font-medium leading-relaxed text-foreground">
+            &ldquo;{items[index].quote}&rdquo;
+          </p>
           <footer className="mt-4 text-sm text-muted">- {items[index].author}</footer>
         </motion.blockquote>
       </AnimatePresence>

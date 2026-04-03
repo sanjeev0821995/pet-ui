@@ -54,7 +54,7 @@ export default function HomePage() {
                 <h3 className="font-heading text-xl font-bold">{service.title}</h3>
                 <p className="mt-3 text-sm text-muted">{service.description}</p>
                 <Link href={service.href} className="mt-4 inline-flex text-sm font-semibold text-accent">
-                  Explore service ->
+                  Explore service
                 </Link>
               </article>
             </Reveal>
