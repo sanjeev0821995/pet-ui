@@ -1,0 +1,16 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#0d1f33"/>
+  <circle cx="600" cy="400" r="250" fill="#142f4d" stroke="#6785a7" stroke-width="6"/>
+  <circle cx="600" cy="400" r="160" fill="#0f243c" stroke="#8aa4be" stroke-width="5"/>
+  <circle cx="600" cy="400" r="70" fill="#f97316"/>
+  <g stroke="#7f9ab6" stroke-width="5">
+    <path d="M600 150V70"/>
+    <path d="M600 730V650"/>
+    <path d="M350 400H270"/>
+    <path d="M930 400H850"/>
+    <path d="M420 220L365 165"/>
+    <path d="M780 580L835 635"/>
+    <path d="M420 580L365 635"/>
+    <path d="M780 220L835 165"/>
+  </g>
+</svg>
